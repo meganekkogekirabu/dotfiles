@@ -1,0 +1,11 @@
+[template]
+detail = "{{{title}}}"
+state = "{{{artist_display}}}"
+large_text = "{{#if album}}{{{album}}}{{/if}}"
+small_text = "{{#if player}}Playing on {{{player}}}{{else}}MPRIS{{/if}}"
+
+[cover.provider]
+provider = ["musicbrainz", "catbox"]
+
+[player.Videos]
+ignore = true

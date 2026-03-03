@@ -1,0 +1,15 @@
+# style
+maximize = "true"
+font-family = "Adwaita Mono"
+
+# shell
+shell-integration = "fish"
+command = /usr/bin/fish --login --interactive
+
+# keybinds
+keybind = global:ctrl+h=goto_split:left
+keybind = global:ctrl+j=goto_split:down
+keybind = global:ctrl+k=goto_split:up
+keybind = global:ctrl+l=goto_split:right
+keybind = global:ctrl+shift+x=clear_screen
+focus-follows-mouse = "true"
